@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  background: radial-gradient(circle at top, #0f2027, #000);
+  font-family: "Segoe UI", sans-serif;
+  color: cyan;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* LOGIN */
+.login-body {
+  flex-direction: column;
+}
+
+.login-box {
+  background: black;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 0 25px cyan;
+  text-align: center;
+}
+
+.login-box input {
+  width: 220px;
+  padding: 10px;
+  margin: 15px 0;
+  background: black;
+  border: 1px solid cyan;
+  color: cyan;
+}
+
+.login-box button {
+  padding: 10px 30px;
+  background: cyan;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#error {
+  color: red;
+}
+
+/* GAME */
+canvas {
+  background: linear-gradient(#111, #000);
+  border-radius: 12px;
+  box-shadow: 0 0 20px cyan;
+}
+
+.hud {
+  position: absolute;
+  top: 15px;
+  text-align: center;
+}
+
+/* SIUU TEXT */
+#siuuText {
+  position: absolute;
+  top: 50%;
+  font-size: 60px;
+  font-weight: bold;
+  color: cyan;
+  text-shadow: 0 0 30px cyan;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-50%);
+}
+body {
+  margin: 0;
+  background: radial-gradient(circle at center, #020024, #000);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/* HUD */
+.hud {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  color: #0ff;
+  z-index: 10;
+}
+
+/* 🔥 SIUU TEXT */
+#siuuText {
+  position: absolute;
+  top: 20px;              /* top */
+  left: 50%;              /* center horizontally */
+  transform: translateX(-50%);
+  font-size: 36px;
+  font-weight: bold;
+  color: yellow;          /* ✅ yellow color */
+  text-shadow: 
+    0 0 10px #ff0,
+    0 0 20px #ffa500;     /* glow effect */
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+  z-index: 20;
+  pointer-events: none;
+}
+
+
+
